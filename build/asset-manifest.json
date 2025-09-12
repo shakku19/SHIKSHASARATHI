@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e99c6bc1.css",
+    "main.js": "/static/js/main.31748610.js",
+    "static/media/signInlogin.png": "/static/media/signInlogin.e8020e6681337eb96c9b.png",
+    "static/media/loginbackground.png": "/static/media/loginbackground.f7ea5d691849f996cb83.png",
+    "static/media/InterVariable-Italic.woff2": "/static/media/InterVariable-Italic.e295f70fe3e2df296c7b.woff2",
+    "static/media/InterVariable.woff2": "/static/media/InterVariable.a0e477f2f1f9d2376fde.woff2",
+    "static/media/primeicons.svg": "/static/media/primeicons.6ed59f962963a4a73af2.svg",
+    "static/media/primeicons.eot": "/static/media/primeicons.ff0c4cd79b2ffca2de54.eot",
+    "static/media/primeicons.woff": "/static/media/primeicons.8931fda1930c3bd21e96.woff",
+    "static/media/primeicons.ttf": "/static/media/primeicons.a5c2a53d1ff7a9ff5933.ttf",
+    "static/media/primeicons.woff2": "/static/media/primeicons.024b32cc7bf399b1a847.woff2",
+    "index.html": "/index.html",
+    "main.e99c6bc1.css.map": "/static/css/main.e99c6bc1.css.map",
+    "main.31748610.js.map": "/static/js/main.31748610.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e99c6bc1.css",
+    "static/js/main.31748610.js"
+  ]
+}

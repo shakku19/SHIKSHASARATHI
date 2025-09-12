@@ -1,0 +1,71 @@
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.signup-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+ background-image: url('../../../public/signInlogin.png');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.45);
+  z-index: -1;
+}
+
+.signup-content {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+  z-index: 1;
+}
+
+.signup-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.signup-card h2 {
+  color: white;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 24px;
+}
+
+.signup-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  margin-bottom: 0rem;
+  font-size: 14px;
+}
+
+.signup-error {
+  margin-bottom: 1.5rem;
+}
+
+.signup-success {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .signup-content {
+    padding: 15px;
+  }
+  
+  .signup-card {
+    padding: 1.5rem;
+  }
+}
