@@ -3,35 +3,28 @@ import { Toast } from 'primereact/toast';
 import { useNavigate } from 'react-router-dom';
 import BrandHeader from '../../components/BrandHeader/BrandHeader';
 import LoginForm from '../../components/LoginForm/LoginForm';
-import { loginUser } from '../../services/api';
 import './LoginPage.css';
 
 const LoginPage = () => {
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
-    const [loading, setLoading] = useState(false);
     const [errors, setErrors] = useState({});
     const toast = useRef(null);
     const navigate = useNavigate();
 
     const validateForm = () => {
         const newErrors = {};
-
         if (!username.trim()) {
             newErrors.username = 'Username is required';
         }
-
         if (!password) {
             newErrors.password = 'Password is required';
-        } else if (password.length < 8) {
-            newErrors.password = 'Password must be at least 8 characters';
         }
-
         setErrors(newErrors);
         return Object.keys(newErrors).length === 0;
     };
 
-    const handleLogin = async () => {
+    const handleLogin = () => {
         if (!validateForm()) {
             toast.current.show({
                 severity: 'warn',
@@ -42,33 +35,17 @@ const LoginPage = () => {
             return;
         }
 
-        setLoading(true);
+        // 👉 Bypass API, directly navigate
+        toast.current.show({
+            severity: 'success',
+            summary: 'Login Successful',
+            detail: 'Redirecting...',
+            life: 1500,
+        });
 
-        const credentials = { username, password };
-        const result = await loginUser(credentials);
-
-        if (result.success) {
-            toast.current.show({
-                severity: 'success',
-                summary: 'Login Successful',
-                detail: result.message || 'Redirecting...',
-                life: 2000,
-            });
-
-            // Redirect to dashboard after delay
-            setTimeout(() => {
-                navigate('/dashboard');
-            }, 2000);
-        } else {
-            toast.current.show({
-                severity: 'error',
-                summary: 'Login Failed',
-                detail: result.message,
-                life: 3000,
-            });
-        }
-
-        setLoading(false);
+        setTimeout(() => {
+            navigate('/CareerLanding');
+        }, 1500);
     };
 
     return (
@@ -91,7 +68,7 @@ const LoginPage = () => {
                         setPassword={setPassword}
                         errors={errors}
                         onSubmit={handleLogin}
-                        loading={loading}
+                        loading={false} // no loading needed now
                     />
                 </div>
             </div>

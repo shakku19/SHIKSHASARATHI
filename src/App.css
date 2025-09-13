@@ -48,3 +48,15 @@ body {
 .p-inputtext::placeholder {
   color: rgba(255, 255, 255, 0.6);
 }
+
+.p-menu .p-menuitem >.p-menuitem-content {
+  color: #4b5563;
+  transition: box-shadow 0.2s;
+  border-radius: 0;
+  padding: 10px !important;
+}
+.p-menu .p-menuitem > .p-menuitem-content .p-menuitem-link .p-menuitem-icon {
+    color: #6b7280;
+    margin-right: 0.5rem;
+    margin-right: 12px !important;
+}

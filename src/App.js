@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import LoginPage from './pages/LoginPage/LoginPage';
 import SignupPage from './pages/SignupPage/SignupPage';
+import CareerLanding from './pages/CareerGuideLanding/CareerGuideLanding';
 import 'primereact/resources/themes/lara-light-cyan/theme.css';
 import 'primereact/resources/primereact.min.css';
 import 'primeicons/primeicons.css';
@@ -17,6 +18,10 @@ function App() {
 
           {/* Signup Page */}
           <Route path="/signup" element={<SignupPage />} />
+
+          {/*  CareerGuideLanding cofig page */}
+          <Route path="/CareerLanding" element={<CareerLanding/>} />
+
         </Routes>
       </div>
     </Router>
